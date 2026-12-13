@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090909"><title>My Music</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="glow"></div><main class="app">
+<header><div><div class="eyebrow">YOUR PERSONAL LIBRARY</div><h1>My Music<span>．</span></h1></div><div class="avatar">♫</div></header>
+<div class="search"><span>⌕</span><input id="search" placeholder="Поиск музыки"></div>
+<section class="hero glass">
+<div class="hero-top"><span class="pill">PERSONAL PLAYER</span><span class="dots">•••</span></div>
+<div class="disc"><div class="disc-core">♫</div></div>
+<div class="now-label">СЕЙЧАС ИГРАЕТ</div><div class="track-title" id="nowTitle">Выбери свой трек</div><div class="artist" id="nowArtist">Твоя музыка — твои правила</div>
+<audio id="audio"></audio>
+<div class="progress"><span id="current">0:00</span><input id="seek" type="range" min="0" max="100" value="0"><span id="duration">0:00</span></div>
+<div class="controls"><button id="shuffle" class="sub">⤨</button><button id="prev" class="sub">Ⅱ◀</button><button id="play" class="play">▶</button><button id="next" class="sub">▶Ⅱ</button><button id="repeat" class="sub">↻</button></div>
+</section>
+<div class="section-head"><h2>Медиатека</h2><span id="count">0 треков</span></div>
+<div class="actions"><button id="uploadBtn" class="action glass">＋ Добавить трек</button><button id="refresh" class="action glass">↻ Обновить</button><input id="file" type="file" accept="audio/*" hidden></div>
+<section id="tracks" class="tracks"><div class="empty glass">Здесь пока пусто.<br>Добавь первый трек.</div></section>
+<nav class="bottom glass"><span class="active">⌂<small>Главная</small></span><span>♫<small>Медиатека</small></span><span>♡<small>Избранное</small></span><span>⚙<small>Настройки</small></span></nav>
+<div id="toast" class="toast"></div>
+</main><script src="/app.js"></script></body></html>
